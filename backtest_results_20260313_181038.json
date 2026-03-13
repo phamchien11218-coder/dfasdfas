@@ -1,0 +1,11 @@
+{
+  "BTC/USD": {
+    "error": "FibonacciBacktestStrategy._get_stop_loss() got an unexpected keyword argument 'take_profit'"
+  },
+  "ETH/USD": {
+    "error": "FibonacciBacktestStrategy._get_stop_loss() got an unexpected keyword argument 'take_profit'"
+  },
+  "PORTFOLIO": {
+    "error": "No valid backtest results"
+  }
+}
