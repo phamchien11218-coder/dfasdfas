@@ -1,8 +1,0 @@
-{
-  "BTC/USD": {
-    "error": "Long orders require: SL (68827.73) < LIMIT (68827.73) < TP (69206.97)"
-  },
-  "PORTFOLIO": {
-    "error": "No valid backtest results"
-  }
-}
